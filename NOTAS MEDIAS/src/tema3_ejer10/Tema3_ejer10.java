@@ -1,7 +1,7 @@
 package tema3_ejer10;
 
 
-
+//proceso de pull
 public class Tema3_ejer10 {
 
 boolean calcularMedia(double nota1, double nota2, double nota3) {
